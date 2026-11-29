@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rishavraj03/leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rishavraj03/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rishavraj03/leetcode-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/rishavraj03/leetcode-solutions/tree/master/0018-4sum) |
@@ -43,6 +44,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rishavraj03/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/rishavraj03/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
