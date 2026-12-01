@@ -18,6 +18,7 @@
 | [0088-merge-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/rishavraj03/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/rishavraj03/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rishavraj03/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/rishavraj03/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -39,6 +40,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rishavraj03/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rishavraj03/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0493-reverse-pairs](https://github.com/rishavraj03/leetcode-solutions/tree/master/0493-reverse-pairs) |
 ## Greedy
