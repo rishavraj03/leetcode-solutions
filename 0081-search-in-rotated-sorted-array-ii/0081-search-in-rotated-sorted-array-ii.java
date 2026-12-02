@@ -7,10 +7,14 @@ class Solution {
             if(nums[mid]==target){
                 return true;
             }
+
+            //duplicates
             if(nums[mid]==nums[low] && nums[mid]==nums[high]){
                 low++;
                 high--;
             }
+
+            //right side array is sorted
             else if(nums[mid]<=nums[high]){
                 if(target<=nums[high] && target>nums[mid]){
                     low = mid+1;
@@ -19,6 +23,8 @@ class Solution {
                     high = mid-1;
                 }
             }
+
+            //left side array is sorted
             else{
                 if(target<nums[mid] && target>=nums[low]){
                     high = mid-1;
