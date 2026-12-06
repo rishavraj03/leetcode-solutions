@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/rishavraj03/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/rishavraj03/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rishavraj03/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/rishavraj03/leetcode-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/rishavraj03/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -148,4 +149,8 @@
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/rishavraj03/leetcode-solutions/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
