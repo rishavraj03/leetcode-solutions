@@ -35,6 +35,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/rishavraj03/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/rishavraj03/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/rishavraj03/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Two Pointers
 |  |
@@ -62,6 +63,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/rishavraj03/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/rishavraj03/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Greedy
 |  |
