@@ -2,12 +2,12 @@ class Solution {
     public int maximumProduct(int[] nums) {
         Arrays.sort(nums);
         int product = 1;
-        if(nums.length<=3){
-            for(int i=0;i<nums.length;i++){
-                product = product * nums[i];
-            }
-        }
-        else{
+        // if(nums.length<=3){
+        //     for(int i=0;i<nums.length;i++){
+        //         product = product * nums[i];
+        //     }
+        // }
+        // else{
             int product1 = 1;
             int product2 = 1;
             for(int i=nums.length-1;i>nums.length-4;i--){
@@ -23,7 +23,7 @@ class Solution {
             else{
                 product = product2;
             }
-        }
+        // }
         return product;
     }
 }
