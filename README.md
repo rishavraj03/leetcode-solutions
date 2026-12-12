@@ -34,6 +34,7 @@
 | [0493-reverse-pairs](https://github.com/rishavraj03/leetcode-solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rishavraj03/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/rishavraj03/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/rishavraj03/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
@@ -102,6 +103,7 @@
 | [0229-majority-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/0414-third-maximum-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Counting
 |  |
 | ------- |
@@ -174,6 +176,7 @@
 | [0066-plus-one](https://github.com/rishavraj03/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/rishavraj03/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/0268-missing-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
