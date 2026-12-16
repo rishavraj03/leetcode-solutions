@@ -41,6 +41,7 @@
 | [0704-binary-search](https://github.com/rishavraj03/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/rishavraj03/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/rishavraj03/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
@@ -190,6 +191,7 @@
 | [0204-count-primes](https://github.com/rishavraj03/leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/rishavraj03/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
