@@ -7,6 +7,7 @@ class Solution {
             nums[j+1] = nums[j]+gain[i];
             j++;
         }
+        
         int max = nums[0];
         for(int i=1;i<nums.length;i++){
             if(nums[i]>max){
