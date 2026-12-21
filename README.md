@@ -45,6 +45,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rishavraj03/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/rishavraj03/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishavraj03/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1470-shuffle-the-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
@@ -184,6 +185,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/rishavraj03/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/rishavraj03/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishavraj03/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/rishavraj03/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 ## Matrix
@@ -233,4 +235,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishavraj03/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
