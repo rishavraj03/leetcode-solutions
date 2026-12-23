@@ -49,6 +49,7 @@
 | [1470-shuffle-the-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
+| [1672-richest-customer-wealth](https://github.com/rishavraj03/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/rishavraj03/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1929-concatenation-of-array) |
@@ -194,6 +195,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/rishavraj03/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [1672-richest-customer-wealth](https://github.com/rishavraj03/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Math
 |  |
