@@ -57,6 +57,7 @@
 | [1732-find-the-highest-altitude](https://github.com/rishavraj03/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2540-minimum-common-value](https://github.com/rishavraj03/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
 | ------- |
@@ -70,6 +71,7 @@
 | [0088-merge-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishavraj03/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [2540-minimum-common-value](https://github.com/rishavraj03/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
 | ------- |
@@ -89,6 +91,7 @@
 | [0875-koko-eating-bananas](https://github.com/rishavraj03/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
+| [2540-minimum-common-value](https://github.com/rishavraj03/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Greedy
 |  |
 | ------- |
@@ -109,6 +112,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/rishavraj03/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+| [2540-minimum-common-value](https://github.com/rishavraj03/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Divide and Conquer
 |  |
 | ------- |
