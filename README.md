@@ -219,6 +219,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/rishavraj03/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/rishavraj03/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/rishavraj03/leetcode-solutions/tree/master/0204-count-primes) |
@@ -282,4 +283,12 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
