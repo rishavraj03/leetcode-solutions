@@ -18,6 +18,7 @@
 | [0066-plus-one](https://github.com/rishavraj03/leetcode-solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/rishavraj03/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/rishavraj03/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/rishavraj03/leetcode-solutions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rishavraj03/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/rishavraj03/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -237,6 +238,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/rishavraj03/leetcode-solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/rishavraj03/leetcode-solutions/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
@@ -298,4 +300,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rishavraj03/leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/rishavraj03/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
